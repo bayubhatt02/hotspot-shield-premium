@@ -62,3 +62,4 @@ Turn on auto-connect for untrusted networks in Settings on day one. It removes t
 Hotspot Shield and Hotspot Shield Premium are trademarks of Aura. This page is an independent write-up and is not affiliated with or endorsed by Aura. Settings and behavior may differ between versions, so verify labels in your installed app.
 
 <!-- m:0746af0ea8 -->
+
